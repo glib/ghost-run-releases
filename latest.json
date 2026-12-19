@@ -1,0 +1,18 @@
+{
+  "tag_name": "v9.0.2",
+  "name": "Ghost Run 9.0.2",
+  "html_url": "https://github.com/glib/ghost-run/releases/tag/v9.0.2",
+  "body": "### Fixes\n\n- check a project's footage before opening it in Resolve (#230)\n",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+    {
+      "name": "SHA256SUMS",
+      "browser_download_url": "https://glib.github.io/ghost-run-releases/9.0.2/SHA256SUMS"
+    },
+    {
+      "name": "ghost-run-9.0.2-x86_64-linux.tar.gz",
+      "browser_download_url": "https://glib.github.io/ghost-run-releases/9.0.2/ghost-run-9.0.2-x86_64-linux.tar.gz"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[Flatpak Ref]
+Name=io.github.glib.GhostRun
+Branch=master
+Title=Ghost Run
+Url=https://glib.github.io/ghost-run-releases/repo/
+SuggestRemoteName=ghost-run
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
+IsRuntime=false
+GPGKey=mDMEaxo7RBYJKwYBBAHaRw8BAQdACRQ9QTKAVhSe0CMfomzVx+9VjF7asyXkz18vp9RecFW0HEdob3N0IFJ1biBGbGF0cGFrIHJlcG9zaXRvcnmIkwQTFgoAOxYhBPZHb93q2ZOXiPsFN+Ys0Nsko3CeBQJrGjtEAhsDBQsJCAcCAiICBhUKCQgLAgQWAgMBAh4HAheAAAoJEOYs0Nsko3CeuiEBAMRQnCcnZh9xmzFCG2pkHWrAIYSM/lNRrYi+VLiF/gJMAQCdM9xAKCWkML+tHoIPYcBc3NfF3Utmpm0ve+7AwmqzBg==
