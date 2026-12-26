@@ -1,0 +1,18 @@
+{
+  "tag_name": "v18.7.0",
+  "name": "Ghost Run 18.7.0",
+  "html_url": "https://github.com/glib/ghost-run/releases/tag/v18.7.0",
+  "body": "### New\n\n- thumbnail styles, and feedback on just the thumbnail (#439)\n",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+    {
+      "name": "SHA256SUMS",
+      "browser_download_url": "https://glib.github.io/ghost-run-releases/18.7.0/SHA256SUMS"
+    },
+    {
+      "name": "ghost-run-18.7.0-x86_64-linux.tar.gz",
+      "browser_download_url": "https://glib.github.io/ghost-run-releases/18.7.0/ghost-run-18.7.0-x86_64-linux.tar.gz"
+    }
+  ]
+}
