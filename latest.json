@@ -1,0 +1,18 @@
+{
+  "tag_name": "v19.1.1",
+  "name": "Ghost Run 19.1.1",
+  "html_url": "https://github.com/glib/ghost-run/releases/tag/v19.1.1",
+  "body": "### Fixes\n\n- leave Resolve's renders out of Footage (#506)\n",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+    {
+      "name": "SHA256SUMS",
+      "browser_download_url": "https://glib.github.io/ghost-run-releases/19.1.1/SHA256SUMS"
+    },
+    {
+      "name": "ghost-run-19.1.1-x86_64-linux.tar.gz",
+      "browser_download_url": "https://glib.github.io/ghost-run-releases/19.1.1/ghost-run-19.1.1-x86_64-linux.tar.gz"
+    }
+  ]
+}
